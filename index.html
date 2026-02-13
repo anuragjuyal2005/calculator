@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator">
+        <div class="top-bar">
+            <span id="mode">DEG</span>
+            <button id="toggleMode">RAD</button>
+        </div>
+
+        <input type="text" id="display" readonly>
+
+        <div class="buttons">
+            <!-- Scientific -->
+            <button class="calc-btn func">sin</button>
+            <button class="calc-btn func">cos</button>
+            <button class="calc-btn func">tan</button>
+            <button class="calc-btn func">√</button>
+
+            <button class="calc-btn func">log</button>
+            <button class="calc-btn func">ln</button>
+            <button class="calc-btn func">x²</button>
+            <button class="calc-btn func">π</button>
+
+            <!-- Control -->
+            <button class="calc-btn clear">C</button>
+            <button class="calc-btn delete">⌫</button>
+            <button class="calc-btn operator">%</button>
+            <button class="calc-btn operator">÷</button>
+
+            <!-- Numbers -->
+            <button class="calc-btn">7</button>
+            <button class="calc-btn">8</button>
+            <button class="calc-btn">9</button>
+            <button class="calc-btn operator">×</button>
+
+            <button class="calc-btn">4</button>
+            <button class="calc-btn">5</button>
+            <button class="calc-btn">6</button>
+            <button class="calc-btn operator">−</button>
+
+            <button class="calc-btn">1</button>
+            <button class="calc-btn">2</button>
+            <button class="calc-btn">3</button>
+            <button class="calc-btn operator">+</button>
+
+            <button class="calc-btn zero">0</button>
+            <button class="calc-btn">.</button>
+            <button class="calc-btn equal">=</button>
+        </div>
+
+        <div class="history">
+            <h3>History</h3>
+            <ul id="historyList"></ul>
+            <button id="clearHistory">Clear History</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
